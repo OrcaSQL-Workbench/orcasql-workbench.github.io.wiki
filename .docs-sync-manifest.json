@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "files": [
+    "Home.md",
+    "SQL 历史与文件.md",
+    "SQL 编辑与执行.md",
+    "_Footer.md",
+    "_Sidebar.md",
+    "入门指南.md",
+    "常见问题.md",
+    "结果查看与导出.md",
+    "连接管理与 TLS.md"
+  ]
+}
